@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chicken Wings Recipe</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background-image: url('https://i.imgur.com/6g5B8hS.jpeg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+
+    .overlay {
+      background: rgba(0, 0, 0, 0.55);
+      width: 100%;
+      min-height: 100vh;
+      padding: 40px 0;
+    }
+
+    .container {
+      max-width: 750px;
+      margin: auto;
+      background: rgba(255, 255, 255, 0.92);
+      padding: 30px;
+      border-radius: 20px;
+      backdrop-filter: blur(5px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+      animation: fadeIn 1.2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 28px;
+      color: #b30000;
+      text-shadow: 1px 1px 2px #fff;
+    }
+
+    .section-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin-top: 20px;
+      color: #a1261c;
+    }
+
+    label {
+      font-weight: bold;
+      margin-top: 12px;
+      display: block;
+      color: #333;
+    }
+
+    textarea, input {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #bbb;
+      border-radius: 10px;
+      margin-top: 5px;
+      font-size: 14px;
+      background: #fff;
+      box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .footer-note {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 14px;
+      color: #333;
+      opacity: 0.9;
+    }
+
+    .stamp {
+      text-align: center;
+      margin-top: 25px;
+      font-size: 22px;
+      font-weight: bold;
+      color: #b30000;
+      text-shadow: 1px 1px 2px #000;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="overlay">
+    <div class="container">
+      <h2>🔥 CRISPY CHICKEN WINGS RECIPE 🍗</h2>
+
+      <label>Recipe Name:</label>
+      <input type="text" value="Ultimate Crispy Fried Chicken Wings" />
+
+      <div class="section-title">Ingredients:</div>
+      <textarea rows="7">• 1 kilo chicken wings
+• 1 tsp salt
+• 1 tsp pepper
+• 2 tbsp soy sauce
+• 1 tbsp garlic powder
+• 1 tbsp paprika
+• 1 cup flour
+• 1/2 cup cornstarch
+• Cooking oil
+      </textarea>
+
+      <div class="section-title">Procedure:</div>
+      <textarea rows="8">1. Wash and pat dry the chicken wings.
+2. Marinate with salt, pepper, soy sauce, garlic powder, and paprika for 30 mins.
+3. Mix flour and cornstarch in a separate bowl.
+4. Coat each chicken wing evenly in the flour mix.
+5. Heat oil and deep fry until golden brown and crispy.
+6. Let excess oil drain.
+7. Serve hot with your favorite dip.
+      </textarea>
+
+      <label>Estimated Cost:</label>
+      <input type="text" value="₱180 per batch" />
+
+      <div class="stamp">✨ BEST SELLER RECIPE ✨</div>
+      <div class="footer-note">Perfect for business, school events, or home cooking!</div>
+
+    </div>
+  </div>
+
+</body>
+</html>
